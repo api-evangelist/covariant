@@ -1,4 +1,4 @@
-# covariant
+# Covariant
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,4 +64,92 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Covariant — warehouse-robotics AI; Covariant Brain and RFM-1 robotics foundation model (founders and non-exclusive IP license acquired by Amazon, 2024).
+Covariant is an Emeryville, California warehouse-robotics AI company founded in 2017 (originally as Embodied Intelligence) by UC Berkeley professor Pieter Abbeel and his former students Peter Chen, Rocky Duan, and Tianhao Zhang. The company builds the Covariant Brain, a universal AI platform that enables industrial picking robots to handle virtually any SKU regardless of shape, size, or packaging, and in March 2024 it introduced RFM-1 (Robotics Foundation Model 1), an 8-billion-parameter multimodal transformer trained on text, images, video, robot actions, and numerical sensor readings to give robots human-like reasoning over the physical world. Covariant ships AI-powered solutions for order picking, sortation, item induction, kitting, depalletization, and goods-to-person workflows, delivered through long-running integration partnerships with KNAPP (Pick-it-Easy Robot, since 2020) and ABB (warehouse robotics, since 2020), as well as deployments with retailers and logistics providers worldwide. In August 2024, Amazon announced a non-exclusive license to Covariant's robotic foundation models and hired its three co-founders along with roughly a quarter of its workforce in a reverse-acquihire arrangement; Covariant continues to operate independently under COO-turned-CEO Ted Stinson and co-founder Tianhao Zhang. The Covariant Brain and RFM-1 are proprietary, deployed on-premise on partner robotics hardware, and the company has no public developer API, SDK, open-source release, or third-party developer program.
+
+**Areas:** Robotics · Warehouse Robotics · Warehouse Automation · Industrial Robotics · AI Robotics · Embodied AI · Foundation Models · Robotics Foundation Model · RFM-1 · Covariant Brain · Picking Robots · Depalletization
+
+## Covariant on APIs.io
+
+Everything profiled for Covariant is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/covariant/](https://apis.io/providers/covariant/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Covariant Context](https://apis.io/jsonld/covariant/covariant-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Covariant Industrial Robotics Vocabulary](https://apis.io/vocabularies/covariant/covariant-vocabulary/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Covariant Domain Security](https://apis.io/security/covariant/covariant-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://covariant.ai)
+- [Blog](https://covariant.ai/resources/blog/)
+
+## API Evangelist rating
+
+**Kin Score 7.4** — minimal · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 14.7 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 10.8** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/covariant/](https://apis.io/providers/covariant/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Covariant: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/covariant/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
